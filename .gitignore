@@ -150,3 +150,8 @@ media/
 
 sent_emails/
 
+
+# статика проекта (по требованию преподавателя не хранится в git)
+static/
+static-dev/
+html/
